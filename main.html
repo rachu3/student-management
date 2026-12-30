@@ -1,0 +1,35 @@
+import React from "react";
+
+function Dashboard() {
+
+  const students = 120;
+  const courses = 6;
+  const departments = 4;
+
+  return (
+    <div>
+      <h1>Student Management Dashboard</h1>
+
+      <div className="dashboard">
+
+        <div className="card">
+          <h3>Total Students</h3>
+          <h2>{students}</h2>
+        </div>
+
+        <div className="card">
+          <h3>Total Courses</h3>
+          <h2>{courses}</h2>
+        </div>
+
+        <div className="card">
+          <h3>Departments</h3>
+          <h2>{departments}</h2>
+        </div>
+
+      </div>
+    </div>
+  );
+}
+
+export default Dashboard;
